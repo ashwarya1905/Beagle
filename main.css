@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+
+}
+
+.header {
+  padding: 20px;
+  margin : 10px;
+  color: #000000;
+  border: 1px solid #000000;
+ 
+}
+.header h1{
+ text-decoration: underline;
+}
+.header p {
+  font-size: 15px;
+
+}
+
+
+.image {
+  text-align: left;
+  margin: 20px;
+  text-decoration: underline;
+}
+.image img {
+  width: 300px;
+  height: auto;
+  border-radius: 1px;
+  margin: 20px 5px;
+}
+
+.trivia {
+  padding: 20px;
+  margin : 10px;
+ 
+}
+
+.trivia h1{
+ text-decoration: underline;
+}
+
+.trivia ol {
+font-size: 15px;
+}
+
